@@ -2,8 +2,8 @@
   "baseUrl": "https://gpt.mfec.co.th/litellm",
   "flowlioUrl": "https://dmhub.mfec.dev/Flowlio",
   "update": {
-    "version": "3.2.2",
-    "notes": "HearJot 3.2.2 — Dictate in chat, Easy read anytime 🎙️",
+    "version": "3.3.1",
+    "notes": "HearJot 3.3.1 — Live draft with Lomasub, Thai formal minutes ✨",
     "mac": {
       "url": "https://hearjot.mfec.dev/"
     },
@@ -11,6 +11,102 @@
       "url": "https://hearjot.mfec.dev/"
     },
     "releases": [
+      {
+        "version": "3.3.1",
+        "date": "2026-12-04",
+        "features": [
+          {
+            "icon": "monitor",
+            "title": "Live draft with Lomasub",
+            "detail": "ถอดเสียงร่างด้วย Lomasub ที่รันในเครื่อง เร็วและแม่นขึ้น ใช้บน Windows ได้แล้ว"
+          },
+          {
+            "icon": "scroll-text",
+            "title": "Thai formal minutes",
+            "detail": "เลือก MoM ภาษาไทยแบบทางการได้ เขียนสำนวนรายงานการประชุม แทนภาษาพูด"
+          },
+          {
+            "icon": "users",
+            "title": "Fix names everywhere",
+            "detail": "ชื่อที่ถอดเสียงผิด แก้ใน Names ครั้งเดียว เปลี่ยนทั้ง transcript และ MoM"
+          },
+          {
+            "icon": "shield-check",
+            "title": "Leave out",
+            "detail": "กด ⋮ ที่บรรทัดใน Notebook ให้ AI ไม่เขียนเรื่องนั้นลง MoM"
+          },
+          {
+            "icon": "notebook-pen",
+            "title": "Chat to Notebook",
+            "detail": "คำตอบในแชตมีโน้ตแนะนำ กดเพิ่มลง Notebook ได้ทันที"
+          },
+          {
+            "icon": "file-input",
+            "title": "File meeting date",
+            "detail": "ถอดเสียงจากไฟล์ ใช้วันที่ของไฟล์เป็นวันประชุมใน MoM"
+          },
+          {
+            "icon": "search",
+            "title": "Find in minutes",
+            "detail": "กด Ctrl/⌘F ใน MoM หรือ Easy read เพื่อค้นคำ คำที่เจอขึ้นไฮไลต์"
+          },
+          {
+            "icon": "zap",
+            "title": "Fix performance",
+            "detail": "แอปลื่นขึ้น ใช้เครื่องน้อยลงระหว่างอัด"
+          }
+        ],
+        "tour": [
+          {
+            "icon": "scroll-text",
+            "title": "Thai formal minutes",
+            "detail": "เลือก ไทย (ทางการ) MoM เขียนสำนวนรายงานการประชุม เช่น มอบหมายให้… ดำเนินการ แทนภาษาพูด",
+            "sketch": "thaiformal"
+          },
+          {
+            "icon": "mic",
+            "title": "Dictate in chat",
+            "detail": "กดไมค์ในช่องแชตแล้วพูด ข้อความขึ้นสดขณะพูด กด Enter ส่งได้เลย",
+            "sketch": "dictate"
+          },
+          {
+            "icon": "languages",
+            "title": "Translate, then Keep",
+            "detail": "สลับเป็น Translate พิมพ์ไทยได้ประโยคอังกฤษ กด Keep เก็บไว้อ่านเอง ไม่ส่งให้ AI และไม่ลง MoM",
+            "sketch": "translate"
+          },
+          {
+            "icon": "users",
+            "title": "Fix names everywhere",
+            "detail": "ชื่อที่ถอดเสียงผิด แก้ใน Names ครั้งเดียว เปลี่ยนทั้งใน transcript และ MoM",
+            "sketch": "names"
+          },
+          {
+            "icon": "shield-check",
+            "title": "Leave out",
+            "detail": "กด ⋮ ที่บรรทัดใน Notebook บรรทัดยังอยู่ แต่ AI จะไม่เขียนเรื่องนั้นลง MoM",
+            "sketch": "leaveout"
+          },
+          {
+            "icon": "notebook-pen",
+            "title": "Chat to Notebook",
+            "detail": "พิมพ์บอก AI ให้แก้ในแชต AI ถามว่าจะเพิ่มลง Notebook ไหม กด Add to notes แล้ว MoM จะเขียนตาม Notebook",
+            "sketch": "chatnotes"
+          },
+          {
+            "icon": "file-text",
+            "title": "Easy read",
+            "detail": "กด Easy read ดูทั้งประชุมในหน้าเดียว สรุป มติ ใครทำอะไร นัดถัดไป แยกเป็นการ์ด อ่านง่าย",
+            "sketch": "easyread"
+          },
+          {
+            "icon": "search",
+            "title": "Find in minutes",
+            "detail": "กด Ctrl/⌘F ใน MoM หรือ Easy read เพื่อค้นคำ คำที่เจอขึ้นไฮไลต์",
+            "sketch": "find"
+          }
+        ]
+      },
       {
         "version": "3.2.2",
         "date": "2026-11-24",
