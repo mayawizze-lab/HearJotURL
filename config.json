@@ -2,8 +2,8 @@
   "baseUrl": "https://gpt.mfec.co.th/litellm",
   "flowlioUrl": "https://dmhub.mfec.dev/Flowlio",
   "update": {
-    "version": "3.3.1",
-    "notes": "HearJot 3.3.1 — Live draft with Lomasub, Thai formal minutes ✨",
+    "version": "3.3.2",
+    "notes": "HearJot 3.3.2 — Live draft with Lomasub, Thai formal minutes ✨",
     "mac": {
       "url": "https://hearjot.mfec.dev/"
     },
@@ -12,7 +12,7 @@
     },
     "releases": [
       {
-        "version": "3.3.1",
+        "version": "3.3.2",
         "date": "2026-12-04",
         "features": [
           {
