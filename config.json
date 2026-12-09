@@ -2,8 +2,8 @@
   "baseUrl": "https://gpt.mfec.co.th/litellm",
   "flowlioUrl": "https://dmhub.mfec.dev/Flowlio",
   "update": {
-    "version": "3.3.2",
-    "notes": "HearJot 3.3.2 — Live draft with Lomasub, Thai formal minutes ✨",
+    "version": "3.4.0",
+    "notes": "HearJot 3.4.0 — Import files, What AI sees, Page output ✨",
     "mac": {
       "url": "https://hearjot.mfec.dev/"
     },
@@ -11,6 +11,63 @@
       "url": "https://hearjot.mfec.dev/"
     },
     "releases": [
+      {
+        "version": "3.4.0",
+        "date": "2026-12-09",
+        "features": [
+          {
+            "icon": "paperclip",
+            "title": "Import files",
+            "detail": "นำเข้า Excel, Word, PowerPoint, PDF ไว้ใน Files ใต้ Notebook ให้ AI ใช้เป็นข้อมูลอ้างอิง"
+          },
+          {
+            "icon": "scan-text",
+            "title": "What AI sees",
+            "detail": "คลิกไฟล์ดูข้อความที่ AI อ่านได้จริง ไฟล์ยาวเกินเลือกบางชีตหรือบางส่วนได้"
+          },
+          {
+            "icon": "file-code",
+            "title": "Page output",
+            "detail": "preset เลือกให้ตอบเป็นหน้า HTML ได้ และแก้ในหน้าได้"
+          },
+          {
+            "icon": "spell-check",
+            "title": "Fix spelling, your way",
+            "detail": "ใน Fix spelling คลิกบรรทัดเพื่อพิมพ์แก้เอง ยังไม่เปลี่ยนจนกว่าจะกด Fix"
+          },
+          {
+            "icon": "bug",
+            "title": "Fixes",
+            "detail": "แก้บั๊กหลายจุด และเปลี่ยนชื่อ preset ได้"
+          }
+        ],
+        "tour": [
+          {
+            "icon": "paperclip",
+            "title": "Import files",
+            "detail": "กดคลิปใน Notebook หรือลากไฟล์มาวาง ไฟล์อยู่ใน Files ใต้ Notebook AI ใช้เป็นข้อมูลอ้างอิงเท่านั้น MoM ไม่ใช้ไฟล์",
+            "sketch": "files"
+          },
+          {
+            "icon": "scan-text",
+            "title": "What AI sees",
+            "detail": "คลิกไฟล์เพื่อดูสิ่งที่ AI อ่านได้จริง ไฟล์ยาวเกินขึ้นสีส้ม กด Pick sheets เลือกส่วนที่จะส่งให้ AI",
+            "sketch": "aisees"
+          },
+          {
+            "icon": "file-code",
+            "title": "Page output",
+            "detail": "เปิด Output as a page ใน preset แล้วกด Save Changes คำตอบเป็นหน้า HTML กด Open › Edit แก้ข้อความหรือเพิ่มแถว แล้วกด Done",
+            "sketch": "pageoutput"
+          },
+          {
+            "icon": "spell-check",
+            "title": "Fix spelling, your way",
+            "detail": "ใน Names › Fix spelling คลิกบรรทัดที่แอปแก้ไม่ถูก แล้วพิมพ์เอง ยังไม่เปลี่ยนจนกว่าจะกด Fix",
+            "sketch": "fixspell"
+          }
+        ]
+      },
       {
         "version": "3.3.2",
         "date": "2026-12-04",
