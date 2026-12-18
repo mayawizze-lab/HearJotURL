@@ -1,8 +1,8 @@
 {
   "baseUrl": "removed",
   "update": {
-    "version": "3.5.0",
-    "notes": "HearJot 3.5.0 — Ask Flowlio, Translate, Resume from Stopped ✨",
+    "version": "3.5.1",
+    "notes": "HearJot 3.5.1 — Flowlio meeting audio and Windows recording timing fixed ✨",
     "mac": {
       "url": "https://hearjot.mfec.dev/"
     },
