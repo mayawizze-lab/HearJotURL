@@ -1,8 +1,8 @@
 {
   "baseUrl": "removed",
   "update": {
-    "version": "3.4.0",
-    "notes": "HearJot 3.4.0 — Import files, What AI sees, Page output ✨",
+    "version": "3.5.0",
+    "notes": "HearJot 3.5.0 — Ask Flowlio, Translate, Resume from Stopped ✨",
     "mac": {
       "url": "https://hearjot.mfec.dev/"
     },
@@ -10,6 +10,69 @@
       "url": "https://hearjot.mfec.dev/"
     },
     "releases": [
+      {
+        "version": "3.5.0",
+        "date": "2026-12-18",
+        "features": [
+          {
+            "icon": "message-square",
+            "title": "Ask Flowlio in chat",
+            "detail": "กดปุ่ม Meeting ในช่องแชตให้เป็น Flowlio แล้วถามได้เลย Flowlio ตอบจากข้อมูลโปรเจกต์และเอกสารใน Wiki เช่น ประชุมคราวก่อนสรุปอะไรไว้บ้าง"
+          },
+          {
+            "icon": "languages",
+            "title": "Translate in more languages",
+            "detail": "แปล transcript เป็นไทย อังกฤษ ญี่ปุ่น หรือจีน สลับดูต้นฉบับได้"
+          },
+          {
+            "icon": "mic",
+            "title": "VISAI engine for local transcript",
+            "detail": "VISAI เป็น Local Server เลือกใช้ถอดเสียงร่างแบบสด และถอดเสียงจริงได้"
+          },
+          {
+            "icon": "folder-open",
+            "title": "Ask before opening another",
+            "detail": "ถามก่อนทุกครั้ง ถ้าการเปิดไฟล์ โหลด หรือกดลิงก์จะปิดงานที่เปิดอยู่"
+          },
+          {
+            "icon": "history",
+            "title": "Resume from Stopped",
+            "detail": "อัดต่อในประชุมเดิมได้ (.jot และไฟล์เสียงเดิม) · ปิดไปแล้วก็อัดต่อได้ · เผลอกด Stop ก็อัดต่อได้ · แอปค้างหรือปิดเอง เปิดใหม่กด Open It แล้วอัดต่อได้"
+          }
+        ],
+        "tour": [
+          {
+            "icon": "message-square",
+            "title": "Ask Flowlio in chat",
+            "detail": "กดปุ่ม Meeting ต้นช่องแชตให้เป็น Flowlio (หรือพิมพ์ @fl) ถามได้ทั้งข้อมูลโปรเจกต์ใน Flowlio และเอกสารใน Wiki เช่น ประชุมคราวก่อนสรุปอะไรไว้บ้าง กด × เพื่อกลับมาถามเรื่องประชุมนี้",
+            "sketch": "flowlio-chat"
+          },
+          {
+            "icon": "languages",
+            "title": "Translate in more languages",
+            "detail": "กดปุ่มแปลบน transcript เลือก Thai, English, Japanese หรือ Chinese แล้วกด Confirm กด ORI ที่แถบด้านบนเพื่อดูต้นฉบับ",
+            "sketch": "translate-langs"
+          },
+          {
+            "icon": "mic",
+            "title": "VISAI engine for local transcript",
+            "detail": "VISAI เป็น Local Server ใน Settings ช่อง Transcription เลือก VISAI ASR และ Live draft เลือก VISAI Flash แล้วใส่ URL กับ key ของ VISAI Local Server",
+            "sketch": "visai"
+          },
+          {
+            "icon": "folder-open",
+            "title": "Ask before opening another",
+            "detail": "Load Transcript, Load Audio, Open from Flowlio, Open It หรือกดลิงก์ ถ้าจะปิดงานที่เปิดอยู่ แอปถามก่อนเสมอ งานยังไม่บันทึก กด Save and load (หรือ Save and open) เพื่อบันทึกก่อน หรือ Cancel ไม่เปลี่ยนอะไร",
+            "sketch": "ask-open"
+          },
+          {
+            "icon": "history",
+            "title": "Resume from Stopped",
+            "detail": "ปิดไปแล้ว: Load Transcript เปิด .jot · เผลอกด Stop: กด Save · แอปค้าง/ปิดเอง: เปิดใหม่กด Open It แล้ว Save จากนั้นกด Continue Recording อัดต่อในไฟล์เดิม มีเส้นคั่นช่วงที่หยุด · ถ้ามี live minutes แอปถามก่อนว่าจะทำต่อด้วยไหม",
+            "sketch": "continue-listening"
+          }
+        ]
+      },
       {
         "version": "3.4.0",
         "date": "2026-12-09",
