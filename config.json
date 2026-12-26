@@ -4,7 +4,7 @@
     "chat": "gpt-6.1-terra",
     "transcription": "gemini-3.8-flash",
     "minutes": "gemini-3.8-flash",
-    "translate": "gemini-3-flash"
+    "translate": "gemini-3.8-flash"
   },
   "update": {
     "version": "3.5.2",
