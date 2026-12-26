@@ -1,7 +1,10 @@
 {
   "baseUrl": "removed",
   "models": {
-    "chat": "gemini-3.8-flash"
+    "chat": "gemini-3.8-flash",
+    "transcription": "gemini-3.8-flash",
+    "minutes": "gemini-3.8-flash",
+    "translate": "gemini-3-flash"
   },
   "update": {
     "version": "3.5.2",
