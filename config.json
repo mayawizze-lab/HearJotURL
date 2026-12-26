@@ -1,7 +1,7 @@
 {
   "baseUrl": "removed",
   "models": {
-    "chat": "gpt-6.1-terra"
+    "chat": "gemini-3.8-flash"
   },
   "update": {
     "version": "3.5.2",
