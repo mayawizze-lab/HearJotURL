@@ -1,5 +1,8 @@
 {
   "baseUrl": "removed",
+  "models": {
+    "chat": "gpt-6.1-terra"
+  },
   "update": {
     "version": "3.5.2",
     "notes": "HearJot 3.5.2 — ⌘O / Ctrl+O to dictate in chat, security updates ✨",
